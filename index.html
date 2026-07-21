@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binod Sir Notes - Class 9, 10, B.Ed 1st Year & Sub-Engineer Notes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* Header & Navbar */
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: #f1f5f9;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a, #0f172a);
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 0.75rem 1.8rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        /* Courses / Notes Section */
+        .courses {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: #0f172a;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .card.highlight {
+            border: 2px solid #0284c7;
+        }
+
+        .card-tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            width: fit-content;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: #0f172a;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #16a34a;
+            margin-bottom: 1rem;
+        }
+
+        .buy-btn {
+            background: #0f172a;
+            color: white;
+            border: none;
+            padding: 0.75rem;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .buy-btn:hover {
+            background: #0284c7;
+        }
+
+        /* About Section */
+        .about {
+            background: #e2e8f0;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .about h2 {
+            margin-bottom: 1rem;
+            color: #0f172a;
+        }
+
+        .about-details {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+
+        .about-details p {
+            font-size: 1.05rem;
+            color: #334155;
+            margin-bottom: 0.8rem;
+        }
+
+        /* Payment & Contact */
+        .contact {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 1rem;
+        }
+
+        .payment-box {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .payment-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            width: 320px;
+            border: 1px solid #cbd5e1;
+        }
+
+        .payment-card h3 {
+            color: #0284c7;
+            margin-bottom: 0.5rem;
+        }
+
+        .phone {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0.5rem 0;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Modal Popup */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 450px;
+            text-align: center;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+
+        .modal-payment-info {
+            background: #f1f5f9;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+
+        .whatsapp-btn {
+            display: block;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem;
+            border-radius: 6px;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="container navbar">
+            <h1 class="logo">📚 Binod Sir Notes</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Notes Category</a></li>
+                    <li><a href="#about">About Binod Sir</a></li>
+                    <li><a href="#contact">Buy Notes</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h2>Welcome to Binod Sir's Official Learning Portal</h2>
+            <p>Class 9, 10, B.Ed 1st Year र Sub-Engineer लोकसेवा तयारीको लागि उत्कृष्ट र गुणस्तरीय नोटहरू मात्र रु. ७ मा पाउनुहोस्।</p>
+            <a href="#courses" class="btn">Explore Notes</a>
+        </div>
+    </section>
+
+    <!-- Notes Categories -->
+    <section id="courses" class="courses container">
+        <h2 class="section-title">Available Notes & Study Materials</h2>
+        <div class="grid">
+            
+            <!-- Class 9 & 10 -->
+            <div class="card">
+                <div class="card-tag">School Level</div>
+                <h3>Class 9 & 10 Notes</h3>
+                <p>SLC/SEE परीक्षाको तयारीका लागि विज्ञान, गणित, अंग्रेजी तथा सामाजिक विषयका पूर्ण नोटहरू।</p>
+                <div class="price">रू. ७/- (Only)</div>
+                <button class="buy-btn" onclick="openOrderModal('Class 9 & 10 Notes')">Buy Now</button>
+            </div>
+
+            <!-- B.Ed First Year -->
+            <div class="card">
+                <div class="card-tag">University</div>
+                <h3>B.Ed 1st Year Notes</h3>
+                <p>TU/FU B.Ed First Year का Compulsory तथा Major विषयका मोडल प्रश्नोत्तरसहितका उत्कृष्ट नोटहरू।</p>
+                <div class="price">रू. ७/- (Only)</div>
+                <button class="buy-btn" onclick="openOrderModal('B.Ed 1st Year Notes')">Buy Now</button>
+            </div>
+
+            <!-- Sub-Engineer -->
+            <div class="card highlight">
+                <div class="card-tag">Loksewa</div>
+                <h3>Sub-Engineer (Civil) Notes</h3>
+                <p>प्रदेश तथा संघ लोकसेवाको सब-इन्जिनियर तयारीको लागि सम्पूर्ण Syllabus coverage र MCQs सेटहरू।</p>
+                <div class="price">रू. ७/- (Only)</div>
+                <button class="buy-btn" onclick="openOrderModal('Sub-Engineer Civil Notes')">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Binod Sir</h2>
+            <div class="about-details">
+                <p><strong>नाम (Name):</strong> Binod Kumar Nepali</p>
+                <p><strong>पद (Designation):</strong> Sub Engineer</p>
+                <p><strong>ठेगाना (Address):</strong> Sikhar-11, Doti</p>
+                <p><strong>विवरण:</strong> Binod Kumar Nepali ज्यूले तयार पार्नुभएको उत्कृष्ट नोट्सहरू विद्यार्थीहरूको सहजताका लागि उपलब्ध गराइएको छ।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order & Contact Section -->
+    <section id="contact" class="contact container">
+        <h2>How to Buy Notes?</h2>
+        <p>eSewa मा <strong>रु. ७</strong> भुक्तानी गरी WhatsApp मा Screenshot पठाउनुहोस्। तपाईंले तुरुन्तै PDF Notes प्राप्त गर्नुहुनेछ।</p>
+        
+        <div class="payment-box">
+            <div class="payment-card">
+                <h3>eSewa Number</h3>
+                <p class="phone">📱 9813847499</p>
+                <p>Account Name: <strong>Binod Kumar Nepali</strong></p>
+                <p>Amount: <strong>Rs. 7</strong></p>
+            </div>
+            <div class="payment-card">
+                <h3>Contact / WhatsApp</h3>
+                <p class="phone">💬 9813847499</p>
+                <p>Payment पछि Payment Proof/Screenshot यही नम्बरको WhatsApp मा पठाउनुहोस्।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Binod Sir Notes. All Rights Reserved. Hosted via GitHub Pages.</p>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrderModal()">&times;</span>
+            <h3 id="modalTitle">Order Note</h3>
+            <p style="margin-top: 10px;">नोट खरिद गर्नको लागि eSewa मार्फत <strong>रु. ७</strong> रकम भुक्तानी गर्नुहोस्:</p>
+            <div class="modal-payment-info">
+                <p><strong>eSewa Number:</strong> 9813847499</p>
+                <p><strong>Name:</strong> Binod Kumar Nepali</p>
+                <p><strong>Amount:</strong> Rs. 7</p>
+            </div>
+            <p>भुक्तानी गरिसकेपछि Screenshot तलको WhatsApp नम्बरमा पठाउनुहोस्:</p>
+            <a href="https://wa.me/9779813847499?text=Hello%20Binod%20Sir,%20I%20have%20sent%20Rs.7%20via%20eSewa.%20Please%20send%20me%20the%20notes." target="_blank" class="whatsapp-btn">Send Screenshot on WhatsApp</a>
+        </div>
+    </div>
+
+    <script>
+        function openOrderModal(courseName) {
+            document.getElementById('modalTitle').innerText = "Order: " + courseName;
+            document.getElementById('orderModal').style.display = 'flex';
+        }
+
+        function closeOrderModal() {
+            document.getElementById('orderModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            let modal = document.getElementById('orderModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
